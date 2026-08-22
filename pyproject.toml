@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-magic-hour"
+version = "0.1.0"
+description = "LangChain tools for Magic Hour: AI text-to-video, image-to-video and image generation (Sora 2, Veo 3.1, Kling 3.0, WAN 2.2, GPT-image, Nano Banana Pro, ...)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Rhythm Panchal" }]
+keywords = ["langchain", "magic hour", "magichour", "text-to-video", "image-to-video", "image generation", "ai video", "sora", "veo", "kling"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "langchain-core>=0.3",
+  "magic_hour>=0.70",
+  "pydantic>=2",
+]
+
+[project.urls]
+Homepage = "https://github.com/RhythmP28/langchain-magic-hour"
+Repository = "https://github.com/RhythmP28/langchain-magic-hour"
+Documentation = "https://docs.magichour.ai"
+"Magic Hour" = "https://magichour.ai"
+
+[dependency-groups]
+dev = [
+  "pytest>=8",
+  "pytest-asyncio>=0.24",
+  "ruff>=0.6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["langchain_magic_hour"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B017"]
