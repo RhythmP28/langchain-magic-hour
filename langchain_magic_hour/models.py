@@ -79,7 +79,7 @@ DEFAULT_IMAGE_MODEL = "default"
 
 
 def estimate_video_credits(model: str, duration_seconds: float) -> Optional[int]:
-    """Rough credit cost for a clip, or None for an unknown model."""
+    """Estimate at the listed base rate, or return None for an unknown model."""
     spec = VIDEO_MODELS.get(model)
     if spec is None:
         return None
@@ -120,5 +120,8 @@ def video_model_table() -> str:
         if spec.max_resolution:
             extras.append(f"max {spec.max_resolution}")
         suffix = f" ({'; '.join(extras)})" if extras else ""
-        lines.append(f"- {name}: {dur}, {spec.credits_per_second} credits/sec{suffix}")
+        price = f"{spec.credits_per_second} credits/sec"
+        if name == "minimax-h3":
+            price += " at 480p, 48 at 720p, 72 at 1080p"
+        lines.append(f"- {name}: {dur}, {price}{suffix}")
     return "\n".join(lines)
