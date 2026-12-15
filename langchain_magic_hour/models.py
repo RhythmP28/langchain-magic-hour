@@ -31,7 +31,7 @@ VIDEO_MODELS: Dict[str, VideoModelSpec] = {
         durations=_range(1, 10) + [15, 20, 25, 30], credits_per_second=24, free=True
     ),
     "minimax-h3": VideoModelSpec(
-        durations=_range(1, 10) + [15, 20, 25, 30],
+        durations=_range(1, 30),
         credits_per_second=24,
         max_resolution="1080p",
         free=True,
