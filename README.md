@@ -67,7 +67,7 @@ Errors (bad model/duration, insufficient credits, API errors) are returned as `{
 |---|---|---|---|
 | `wan-2.2` | 3-10, 15 | 24 | **Free tier** (default) |
 | `ltx-2.3` | 1-10, 15, 20, 25, 30 | 24 | **Free tier** |
-| `minimax-h3` | 1-30 | 24 at 480p, 48 at 720p, 72 at 1080p | **Free tier** at 480p |
+| `minimax-h3` | 1-30 | 24 at 480p, 48 at 720p, 72 at 1080p | **Free tier** at 480p, up to 10s without a purchased credit pack |
 | `seedance-1.5` | 4-12 | 30 | |
 | `kling-2.6` | 5, 10 | 36 | |
 | `kling-3.0` | 3-15 | 48 | |
