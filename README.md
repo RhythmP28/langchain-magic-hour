@@ -12,7 +12,9 @@ pip install langchain-magic-hour
 uv add langchain-magic-hour
 ```
 
-Get a free API key at https://magichour.ai/developer (400 credits on signup + 100/day, no card) and export it:
+Free accounts can [claim 100 credits](https://help.magichour.ai/en/articles/12612555-understanding-credits) once per day, up to seven times in total. Each generation uses credits.
+
+Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys) and export it in your shell.
 
 ```bash
 export MAGIC_HOUR_API_KEY="mh_..."
@@ -67,7 +69,7 @@ Errors (bad model/duration, insufficient credits, API errors) are returned as `{
 |---|---|---|---|
 | `wan-2.2` | 3-10, 15 | 24 | **Free tier** (default) |
 | `ltx-2.3` | 1-10, 15, 20, 25, 30 | 24 | **Free tier** |
-| `minimax-h3` | 1-10, 15, 20, 25, 30 | 24 | **Free tier**, max 1080p |
+| `minimax-h3` | 1-30 | 24 at 480p, 48 at 720p, 72 at 1080p | **Free tier** at 480p, up to 10s without a purchased credit pack |
 | `seedance-1.5` | 4-12 | 30 | |
 | `kling-2.6` | 5, 10 | 36 | |
 | `kling-3.0` | 3-15 | 48 | |
@@ -109,6 +111,7 @@ uv build
 
 - Magic Hour API docs: https://docs.magichour.ai
 - LangChain integration guide: [docs/langchain-integration.md](docs/langchain-integration.md)
-- Other Magic Hour integrations: [Vercel AI SDK provider](https://github.com/RhythmP28/magic-hour-ai-provider) (`magic-hour-ai-provider` on npm), [ComfyUI nodes](https://github.com/RhythmP28/comfyui-magic-hour), [MCP server](https://github.com/magichourhq)
+- Other Magic Hour integrations: [Vercel AI SDK provider](https://github.com/RhythmP28/magic-hour-ai-provider) (`magic-hour-ai-provider` on npm), [ComfyUI nodes](https://github.com/RhythmP28/comfyui-magic-hour)
+- [Magic Hour MCP setup](https://magichour.ai/mcp) for clients that connect to `https://mcp.magichour.ai/`
 
 MIT License.

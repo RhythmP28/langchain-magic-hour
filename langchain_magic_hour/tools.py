@@ -28,9 +28,9 @@ from langchain_magic_hour.models import (
 )
 
 _VIDEO_MODEL_GUIDE = (
-    "Credits: failed jobs are refunded automatically. Free-tier models cost 24 credits/sec "
-    "(a 5s 480p wan-2.2 clip is 120 credits). Pick wan-2.2 for cheap/general clips, "
-    "ltx-2.3 or minimax-h3 for longer free clips (up to 30s), kling-3.0 for high-quality "
+    "On the Free plan, use 480p. Clips over 10s require a paid plan or a purchased credit "
+    "pack. A 5s 480p wan-2.2 clip costs 120 credits. Pick wan-2.2 for general clips, "
+    "minimax-h3 for clips up to 30s, kling-3.0 for high-quality "
     "motion, veo3.1 / veo3.1-audio for cinematic output with sound, sora-2 for complex "
     "scenes (720p max).\nAvailable video models (id: durations, price):\n" + video_model_table()
 )
@@ -110,7 +110,7 @@ class MagicHourTextToVideoTool(_BaseMagicHourTool):
 
     Setup:
         Install ``langchain-magic-hour`` and set ``MAGIC_HOUR_API_KEY``
-        (free key at https://magichour.ai/developer).
+        (create a key at https://magichour.ai/developer?tab=api-keys).
 
         .. code-block:: bash
 

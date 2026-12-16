@@ -19,7 +19,7 @@ def resolve_api_key(api_key: Optional[Any]) -> SecretStr:
     if not api_key:
         raise ValueError(
             f"Magic Hour API key not found. Pass api_key=... or set {ENV_VAR}. "
-            "Get a free key (400 credits + 100/day, no card) at https://magichour.ai/developer"
+            "Create a key at https://magichour.ai/developer?tab=api-keys"
         )
     return convert_to_secret_str(api_key)
 

@@ -24,7 +24,7 @@ This page shows how to use the `langchain-magic-hour` tools: `MagicHourTextToVid
 
 | Returns artifact | Native async | Return data | Pricing |
 | :---: | :---: | :--- | :--- |
-| ❌ | ✅ | JSON: `project_id`, `status`, `video_url` / `image_urls`, `credits_charged`, optional `downloaded_paths` | Free tier: 400 credits on signup + 100/day. `wan-2.2`, `ltx-2.3`, `minimax-h3` and the `default` image model are free-tier; a 5s 480p clip is 120 credits. |
+| ❌ | ✅ | JSON: `project_id`, `status`, `video_url` / `image_urls`, `credits_charged`, optional `downloaded_paths` | Free accounts can [claim 100 credits](https://help.magichour.ai/en/articles/12612555-understanding-credits) once per day, up to seven times in total. A 5s `wan-2.2` clip at 480p costs 120 credits. |
 
 ## Setup
 
@@ -36,7 +36,7 @@ pip install -qU langchain-magic-hour
 
 ### Credentials
 
-Create a free API key at [magichour.ai/developer](https://magichour.ai/developer) and set it as `MAGIC_HOUR_API_KEY`:
+Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys) and set `MAGIC_HOUR_API_KEY` to its value.
 
 ```python
 import getpass
@@ -161,7 +161,7 @@ The tool descriptions tell the model which models are free, how much each costs 
 | :--- | :--- | :---: | :--- |
 | `wan-2.2` | 3-10, 15 | 24 | free tier, default |
 | `ltx-2.3` | 1-10, 15, 20, 25, 30 | 24 | free tier |
-| `minimax-h3` | 1-10, 15, 20, 25, 30 | 24 | free tier, max 1080p |
+| `minimax-h3` | 1-30 | 24 at 480p, 48 at 720p, 72 at 1080p | free tier at 480p, up to 10s without a purchased credit pack |
 | `seedance-1.5` | 4-12 | 30 | |
 | `kling-2.6` | 5, 10 | 36 | |
 | `kling-3.0` | 3-15 | 48 | |
