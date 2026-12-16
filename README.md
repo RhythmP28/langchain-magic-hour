@@ -111,6 +111,7 @@ uv build
 
 - Magic Hour API docs: https://docs.magichour.ai
 - LangChain integration guide: [docs/langchain-integration.md](docs/langchain-integration.md)
-- Other Magic Hour integrations: [Vercel AI SDK provider](https://github.com/RhythmP28/magic-hour-ai-provider) (`magic-hour-ai-provider` on npm), [ComfyUI nodes](https://github.com/RhythmP28/comfyui-magic-hour), [MCP server](https://github.com/magichourhq)
+- Other Magic Hour integrations: [Vercel AI SDK provider](https://github.com/RhythmP28/magic-hour-ai-provider) (`magic-hour-ai-provider` on npm), [ComfyUI nodes](https://github.com/RhythmP28/comfyui-magic-hour)
+- [Magic Hour MCP setup](https://magichour.ai/mcp) for clients that connect to `https://mcp.magichour.ai/`
 
 MIT License.
