@@ -110,7 +110,7 @@ class MagicHourTextToVideoTool(_BaseMagicHourTool):
 
     Setup:
         Install ``langchain-magic-hour`` and set ``MAGIC_HOUR_API_KEY``
-        (free key at https://magichour.ai/developer).
+        (create a key at https://magichour.ai/developer?tab=api-keys).
 
         .. code-block:: bash
 

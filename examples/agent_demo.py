@@ -11,7 +11,7 @@ import sys
 from langchain_magic_hour import MagicHourTextToVideoTool, MagicHourToolkit
 
 if not os.environ.get("MAGIC_HOUR_API_KEY"):
-    sys.exit("Set MAGIC_HOUR_API_KEY (free key at https://magichour.ai/developer)")
+    sys.exit("Set MAGIC_HOUR_API_KEY (get a key at https://magichour.ai/developer?tab=api-keys)")
 
 # 1. Direct tool call, no LLM needed. wan-2.2 / 5s / 480p = 120 credits (free tier).
 tool = MagicHourTextToVideoTool(download_dir="outputs")

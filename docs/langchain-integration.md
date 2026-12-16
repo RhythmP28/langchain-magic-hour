@@ -24,7 +24,7 @@ This page shows how to use the `langchain-magic-hour` tools: `MagicHourTextToVid
 
 | Returns artifact | Native async | Return data | Pricing |
 | :---: | :---: | :--- | :--- |
-| ❌ | ✅ | JSON: `project_id`, `status`, `video_url` / `image_urls`, `credits_charged`, optional `downloaded_paths` | Free tier: 400 credits on signup + 100/day. `wan-2.2`, `ltx-2.3`, `minimax-h3` and the `default` image model are free-tier; a 5s 480p clip is 120 credits. |
+| ❌ | ✅ | JSON: `project_id`, `status`, `video_url` / `image_urls`, `credits_charged`, optional `downloaded_paths` | Free accounts can [claim 100 credits](https://help.magichour.ai/en/articles/12612555-understanding-credits) once per day, up to seven times in total. A 5s `wan-2.2` clip at 480p costs 120 credits. |
 
 ## Setup
 
@@ -36,7 +36,7 @@ pip install -qU langchain-magic-hour
 
 ### Credentials
 
-Create a free API key at [magichour.ai/developer](https://magichour.ai/developer) and set it as `MAGIC_HOUR_API_KEY`:
+Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys) and set `MAGIC_HOUR_API_KEY` to its value.
 
 ```python
 import getpass

@@ -12,7 +12,9 @@ pip install langchain-magic-hour
 uv add langchain-magic-hour
 ```
 
-Get a free API key at https://magichour.ai/developer (400 credits on signup + 100/day, no card) and export it:
+Free accounts can [claim 100 credits](https://help.magichour.ai/en/articles/12612555-understanding-credits) once per day, up to seven times in total. Each generation uses credits.
+
+Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys) and export it in your shell.
 
 ```bash
 export MAGIC_HOUR_API_KEY="mh_..."
